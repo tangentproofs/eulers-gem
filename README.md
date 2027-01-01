@@ -87,7 +87,7 @@ Lean constructs the five Platonic solids and proves them regular (flag-transitiv
 ## Building (Lean)
 
 Toolchain lockstep with other `tangentproofs` repos: **`leanprover/lean4:v4.35.0-rc1`**,
-Mathlib pin `09a9e06e4e5ccd5b783f25e52ad3ebecfb1e2d68`.
+Mathlib tag `v4.35.0-rc1` (revision `c32e1ec0d1eb5237ba344eee50162f45d5b0fc76`).
 
 ```bash
 cd lean
